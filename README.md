@@ -7,13 +7,10 @@ I am a self-taught Full Stack Web Developer with 2+ years of code writing experi
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=Tanishk404&show_icons=true&theme=tokyonight)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Tanishk404&theme=radical)](https://git.io/streak-stats)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishk404&layout=compact&theme=tokyonight)
+[![Tanishk's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Tanishk404&theme=react-dark)](https://github.com/Tanishk404)
 
-![](https://streak-stats.demolab.com?user=Tanishk404&theme=tokyonight)
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=Tanishk404&theme=tokyo-night)
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
