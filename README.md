@@ -7,18 +7,14 @@ I am a self-taught Full Stack Web Developer with 2+ years of code writing experi
 
 # 📊 GitHub Stats
 
-![Tanishk's GitHub stats](https://github-readme-stats.vercel.app/api?username=Tanishk404&show_icons=true&theme=radical)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishk404&layout=compact&theme=radical)
+# 📊 GitHub Stats
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Tanishk404&theme=radical)](https://git.io/streak-stats)
+<img src="https://github-readme-stats.vercel.app/api?username=Tanishk404&show_icons=true&theme=radical&cache_seconds=86400" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishk404&layout=compact&theme=radical&cache_seconds=86400" />
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Tanishk404&theme=radical)](https://git.io/streak-stats)
 
 [![Tanishk's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Tanishk404&theme=react-dark)](https://github.com/Tanishk404)
-![](https://github-readme-stats.vercel.app/api?username=Tanishk404&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Tanishk404&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishk404&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=Tanishk404&icon=2&color=1)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
