@@ -3,8 +3,8 @@ I am a self-taught Full Stack Web Developer with 2+ years of code writing experi
 <br>
 <br>
 <img
-align="right"
-src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUya2JnZnZsdGYyZWVyeGJhOWQxajVyZHB2MGNmcWJoYmNjajZ2a29jOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HscDLzkO8EOTmgkhQP/giphy.gif" width="300"/>
+align="center"
+src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUya2JnZnZsdGYyZWVyeGJhOWQxajVyZHB2MGNmcWJoYmNjajZ2a29jOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HscDLzkO8EOTmgkhQP/giphy.gif" width="350"/>
 
 <br>
 <br>
