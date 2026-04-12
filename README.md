@@ -1,6 +1,6 @@
 # 💫 About Me:
 I am a self-taught Full Stack Web Developer with 2+ years of code writing experience, specializing in building responsive and scalable web applications using the MERN stack. I have hands-on experience in React.js, Node.js, Express.js, and MongoDB, along with strong knowledge of modern frontend technologies like Tailwind CSS and Bootstrap.<br><br>I have built multiple full-stack and frontend projects including an AI Chat Bot, Airbnb Clone, and Netflix Clone, focusing on performance, clean UI, and real-world functionality. I enjoy solving problems, learning new technologies, and building practical applications that improve user experience. Currently, I am continuously improving my skills and looking for opportunities to work on real-world projects and grow as a developer.
-<br>
+
 
 <img
 align="right"
